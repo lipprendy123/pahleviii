@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Alif — Fullstack Developer & QA Engineer</title>
+<title>Alif — Fullstack Developer & QA Tester(Manual & Automation)</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
 <style>
@@ -29,7 +29,7 @@
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: 'DM Sans', sans-serif;
+    font-family: 'Manrope', sans-serif;
     background: var(--bg);
     color: var(--text);
     overflow-x: hidden;
@@ -58,7 +58,7 @@
   }
   body:hover .cursor-follower { opacity: 1; }
 
-  h1, h2, h3, h4 { font-family: 'Syne', sans-serif; }
+  h1, h2, h3, h4 { font-family: 'Space Grotesk', sans-serif; }
 
   /* Noise overlay */
   body::before {
@@ -101,7 +101,7 @@
     border-bottom: 1px solid var(--glass-border);
   }
   .nav-link {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.8rem;
     font-weight: 500;
     letter-spacing: 0.1em;
@@ -123,7 +123,7 @@
   /* Section */
   section { padding: 7rem 0; }
   .section-label {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.7rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
@@ -161,7 +161,7 @@
     padding: 0.85rem 2rem;
     background: var(--accent);
     color: var(--bg);
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
     font-size: 0.8rem;
     letter-spacing: 0.08em;
@@ -179,7 +179,7 @@
     padding: 0.85rem 2rem;
     background: transparent;
     color: var(--text);
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-weight: 600;
     font-size: 0.8rem;
     letter-spacing: 0.08em;
@@ -199,7 +199,7 @@
   .badge {
     display: inline-flex; align-items: center; gap: 0.4rem;
     padding: 0.3rem 0.85rem;
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 0.7rem;
     font-weight: 600;
     letter-spacing: 0.12em;
@@ -221,7 +221,7 @@
     color: var(--muted);
     transition: all 0.25s ease;
     cursor: default;
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     letter-spacing: 0.03em;
   }
   .skill-pill:hover {
@@ -288,7 +288,7 @@
 
   /* Stat number */
   .stat-num {
-    font-family: 'Syne', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: 2.5rem;
     font-weight: 800;
     color: var(--accent);
@@ -413,7 +413,7 @@
   padding: 0.65rem 1.35rem;
   background: var(--accent);
   color: var(--bg);
-  font-family: 'Syne', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-weight: 700;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
@@ -440,7 +440,7 @@
   padding: 1.25rem 1.25rem 1.4rem;
 }
 .cert-title {
-  font-family: 'Syne', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 0.95rem;
   font-weight: 700;
   line-height: 1.3;
@@ -456,7 +456,7 @@
   background: rgba(125,249,194,0.07);
   color: var(--accent);
   border-radius: 2px;
-  font-family: 'Syne', sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
 }
 .cert-tag-blue {
   background: rgba(79,195,247,0.07);
@@ -478,14 +478,15 @@
 <nav id="navbar">
   <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
     <a href="#hero" class="flex items-center gap-2 no-underline">
-      <span style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--accent);">AR</span>
-      <span style="font-size:0.65rem;color:var(--muted);letter-spacing:0.15em;font-family:'Syne',sans-serif;">DEV</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:1.1rem;color:var(--accent);">AR</span>
+      <span style="font-size:0.65rem;color:var(--muted);letter-spacing:0.15em;font-family:'Space Grotesk',sans-serif;">DEV</span>
     </a>
     <div class="hidden md:flex items-center gap-8">
       <a href="#about" class="nav-link">About</a>
       <a href="#skills" class="nav-link">Skills</a>
       <a href="#projects" class="nav-link">Projects</a>
       <a href="#experience" class="nav-link">Experience</a>
+      <a href="#certifications" class="nav-link">Certifications</a>
       <a href="#contact" class="nav-link">Contact</a>
     </div>
     <button class="md:hidden hamburger flex flex-col gap-1.5 cursor-pointer bg-transparent border-none" id="hamburger">
@@ -536,7 +537,7 @@
 
   <!-- Scroll indicator -->
   <div style="position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:0.5rem;opacity:0.4;">
-    <span style="font-size:0.65rem;font-family:'Syne',sans-serif;letter-spacing:0.2em;color:var(--muted);">SCROLL</span>
+    <span style="font-size:0.65rem;font-family:'Space Grotesk',sans-serif;letter-spacing:0.2em;color:var(--muted);">SCROLL</span>
     <div style="width:1px;height:40px;background:linear-gradient(to bottom,var(--accent),transparent);animation:pulse 2s infinite;"></div>
   </div>
 </section>
@@ -546,38 +547,38 @@
 <div style="padding:1.5rem 0;overflow:hidden;">
   <div class="marquee-wrap">
     <div class="marquee-track" style="gap:3rem;">
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">FULLSTACK DEVELOPMENT</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">FULLSTACK DEVELOPMENT</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">QA AUTOMATION</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">QA AUTOMATION</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">MANUAL TESTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">MANUAL TESTING</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">API TESTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">API TESTING</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">BUG REPORTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">BUG REPORTING</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">PLAYWRIGHT</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">PLAYWRIGHT</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">REACT.JS</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">REACT.JS</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">POSTMAN</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">POSTMAN</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
       <!-- duplicate for seamless loop -->
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">FULLSTACK DEVELOPMENT</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">FULLSTACK DEVELOPMENT</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">QA AUTOMATION</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">QA AUTOMATION</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">MANUAL TESTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">MANUAL TESTING</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">API TESTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">API TESTING</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">BUG REPORTING</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">BUG REPORTING</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">PLAYWRIGHT</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">PLAYWRIGHT</span>
       <span style="color:var(--accent2);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">REACT.JS</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">REACT.JS</span>
       <span style="color:var(--accent);font-size:0.5rem;">◆</span>
-      <span style="font-family:'Syne',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">POSTMAN</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-size:0.75rem;letter-spacing:0.2em;color:var(--muted);">POSTMAN</span>
     </div>
   </div>
 </div>
@@ -591,28 +592,27 @@
       <div class="fade-up">
         <p class="section-label">About Me</p>
         <h2 style="font-size:clamp(2rem,4vw,3rem);font-weight:800;line-height:1.1;margin-bottom:2rem;">
-          Developer who thinks<br/><span style="color:var(--accent);">like a tester.</span>
+          Build software.<br/><span style="color:var(--accent);">Make sure it<br/>actually works.</span>
         </h2>
         <div style="display:flex;gap:0.75rem;margin-bottom:2rem;flex-wrap:wrap;">
           <span class="badge badge-green">Fullstack Dev</span>
-          <span class="badge badge-blue">QA Engineer</span>
+          <span class="badge badge-blue">QA Tester (Manual & Automation)</span>
           <span class="badge badge-gold">Open to Work</span>
         </div>
       </div>
 
       <div class="fade-up" style="transition-delay:0.2s;">
         <p style="color:var(--muted);line-height:1.85;margin-bottom:1.5rem;font-size:1rem;">
-         Fullstack Developer with a focus on QA and reliability. I enjoy building scalable features while ensuring they're backed by robust automated tests. From architecture to E2E testing, I aim for code that works and stays working
+        Fullstack Developer with an interest in QA and software reliability. I enjoy building web applications while making sure the features work properly through testing and continuous improvement. I focus on writing clean, maintainable code and supporting it with structured testing.
         </p>
         <p style="color:var(--muted);line-height:1.85;margin-bottom:1.5rem;font-size:1rem;">
           On the QA side, I've grown from writing structured manual test cases to building end-to-end automation suites using <span style="color:var(--text);">Playwright</span> and <span style="color:var(--text);">Cypress</span>. I document bugs clearly with reproduction steps, severity classifications, and evidence — not vague descriptions.
         </p>
         <p style="color:var(--muted);line-height:1.85;font-size:1rem;">
-          I understand <span style="color:var(--text);">SDLC and STLC</span> not just theoretically but practically — how a QA mindset should be embedded from requirements phase, not just at the end. I work comfortably with <span style="color:var(--text);">Jira, Trello, Postman,</span> and version control workflows used in cross-functional teams.
-        </p>
+          I understand the basics of <span style="color:var(--text);">SDLC and STLC</span> and how quality should be considered from the early development phase, not only during final testing. I’m also familiar with tools like <span style="color:var(--text);">Jira, Trello, Postman, and git</span> for collaboration in development teams.
 
         <div style="margin-top:2rem;padding:1.25rem;background:rgba(125,249,194,0.04);border:1px solid rgba(125,249,194,0.12);border-radius:4px;">
-          <p style="font-family:'Syne',sans-serif;font-size:0.8rem;letter-spacing:0.05em;color:var(--accent);margin-bottom:0.5rem;">CORE APPROACH</p>
+          <p style="font-family:'Space Grotesk',sans-serif;font-size:0.8rem;letter-spacing:0.05em;color:var(--accent);margin-bottom:0.5rem;">CORE APPROACH</p>
           <p style="color:var(--muted);font-size:0.9rem;font-style:italic;">"Ship code that works, test code that proves it."</p>
         </div>
       </div>
@@ -640,7 +640,7 @@
             <i class="fas fa-code" style="color:var(--accent);font-size:0.85rem;"></i>
           </div>
           <div>
-            <h3 style="font-size:1rem;font-weight:700;font-family:'Syne',sans-serif;">Development</h3>
+            <h3 style="font-size:1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Development</h3>
             <p style="font-size:0.7rem;color:var(--muted);">Fullstack Engineering Stack</p>
           </div>
         </div>
@@ -668,7 +668,7 @@
             <i class="fas fa-bug" style="color:var(--accent2);font-size:0.85rem;"></i>
           </div>
           <div>
-            <h3 style="font-size:1rem;font-weight:700;font-family:'Syne',sans-serif;">QA</h3>
+            <h3 style="font-size:1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">QA</h3>
             <p style="font-size:0.7rem;color:var(--muted);">Testing & Quality Assurance</p>
           </div>
         </div>
@@ -719,7 +719,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.75rem;display:inline-block;">E2E Automation</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">E-Commerce Testing Suite</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">E-Commerce Testing Suite</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">SauceDemo Platform</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">🛒</span>
@@ -738,7 +738,7 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://github.com/lipprendy123/qa.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/lipprendy123/qa.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> GitHub
             </a>
           </div>
@@ -749,7 +749,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-blue" style="margin-bottom:0.75rem;display:inline-block;">Automation Testing</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">Automation Exercise</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Automation Exercise</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">E - Commerce Platform</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">👜</span>
@@ -768,12 +768,127 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://github.com/lipprendy123/cypress.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/lipprendy123/cypress.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> GitHub
             </a>
           </div>
         </div>
 
+        <!-- QA Card 5 — Traveloka Manual Testing -->
+        <div class="project-card qa-card fade-up" style="padding:1.75rem;border-radius:4px;transition-delay:0.25s;">
+          <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
+            <div>
+              <span class="badge badge-blue" style="margin-bottom:0.75rem;display:inline-block;">Manual Testing</span>
+              <h3 style="font-size:1.1rem;font-weight:700;">Traveloka — Auth, Search & Filter</h3>
+              <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">traveloka.com/id-id</p>
+            </div>
+            <span style="font-size:1.5rem;opacity:0.3;">✈️</span>
+          </div>
+
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;margin-bottom:1.25rem;">
+           Manual testing on registration, login, destination search, date & guest filter, and checkout edge case validation. Fully documented per scenario with 11-column test case structure.
+          </p>
+
+          <!-- Kolom test case breakdown -->
+          <div style="margin-bottom:1.25rem;padding:0.85rem;background:rgba(79,195,247,0.04);border:1px solid rgba(79,195,247,0.1);border-radius:3px;">
+            <p style="font-size:0.65rem;letter-spacing:0.12em;color:var(--accent2);font-weight:600;margin-bottom:0.6rem;">TEST CASE STRUCTURE</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.35rem;">
+              <span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Scenario ID</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Description</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Pre Condition</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Steps to Execute</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Expected Result</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Actual Result</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Status</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Notes</span>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.6rem;margin-bottom:1.25rem;">
+            <div style="padding:0.65rem;background:rgba(79,195,247,0.05);border:1px solid rgba(79,195,247,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent2);">2</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">SCENARIOS</div>
+            </div>
+            <div style="padding:0.65rem;background:rgba(125,249,194,0.05);border:1px solid rgba(125,249,194,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent);">8+</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">TEST CASES</div>
+            </div>
+            <div style="padding:0.65rem;background:rgba(255,215,0,0.05);border:1px solid rgba(255,215,0,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent3);">✓</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">DOCUMENTED</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.25rem;">
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Manual Testing</span>
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Google Sheets</span>
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Test Documentation</span>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;">
+            <a href="https://docs.google.com/spreadsheets/d/1cAlRvFPWasjFHI0jSr1zBNTWIjDhm2Kj6em0u7xzcfo/edit?gid=0#gid=0" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-weight:600;text-decoration:none;">
+              <i class="fas fa-table"></i> View Test Cases
+            </a>
+          </div>
+        </div>
+
+        <!-- QA Card 6 — BuildWithAngga Manual Testing -->
+        <div class="project-card qa-card fade-up" style="padding:1.75rem;border-radius:4px;transition-delay:0.3s;">
+          <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
+            <div>
+              <span class="badge badge-blue" style="margin-bottom:0.75rem;display:inline-block;">Manual Testing</span>
+              <h3 style="font-size:1.1rem;font-weight:700;">BuildWithAngga — Auth & Courses</h3>
+              <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">buildwithangga.com</p>
+            </div>
+            <span style="font-size:1.5rem;opacity:0.3;">🎓</span>
+          </div>
+
+          <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;margin-bottom:1.25rem;">
+            Manual testing on account registration, free class access, and enrollment flow. Focused on input validation, content accessibility, and navigation between learning modules.
+          </p>
+
+          <!-- Kolom test case breakdown -->
+          <div style="margin-bottom:1.25rem;padding:0.85rem;background:rgba(79,195,247,0.04);border:1px solid rgba(79,195,247,0.1);border-radius:3px;">
+            <p style="font-size:0.65rem;letter-spacing:0.12em;color:var(--accent2);font-weight:600;margin-bottom:0.6rem;">TEST CASE STRUCTURE</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.35rem;">
+              <span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Scenario ID</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Description</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Pre Condition</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Steps to Execute</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Expected Result</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Actual Result</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Status</span>
+<span style="font-size:0.65rem;padding:0.15rem 0.5rem;background:rgba(255,255,255,0.04);color:var(--muted);border-radius:2px;">Notes</span>
+            </div>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0.6rem;margin-bottom:1.25rem;">
+            <div style="padding:0.65rem;background:rgba(79,195,247,0.05);border:1px solid rgba(79,195,247,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent2);">2</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">SCENARIOS</div>
+            </div>
+            <div style="padding:0.65rem;background:rgba(125,249,194,0.05);border:1px solid rgba(125,249,194,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent);">6+</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">TEST CASES</div>
+            </div>
+            <div style="padding:0.65rem;background:rgba(255,215,0,0.05);border:1px solid rgba(255,215,0,0.1);border-radius:3px;text-align:center;">
+              <div style="font-size:1.25rem;font-weight:800;color:var(--accent3);">✓</div>
+              <div style="font-size:0.6rem;color:var(--muted);letter-spacing:0.06em;">DOCUMENTED</div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.25rem;">
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Manual Testing</span>
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Google Sheets</span>
+            <span style="font-size:0.7rem;padding:0.2rem 0.6rem;background:rgba(79,195,247,0.08);color:var(--accent2);border-radius:2px;">Test Documentation</span>
+          </div>
+
+          <div style="display:flex;gap:0.75rem;">
+            <a href="https://docs.google.com/spreadsheets/d/1EmO5sGhDuQrEYd9HJeNHrTsl6FG90I4xhwUEiMme7hA/edit?gid=1587278984#gid=1587278984" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent2);font-weight:600;text-decoration:none;">
+              <i class="fas fa-table"></i> View Test Cases
+            </a>
+          </div>
+        </div>
 
       </div>
     </div>
@@ -792,7 +907,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-green" style="margin-bottom:0.75rem;display:inline-block;">Frontend</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">Company Profile Website</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Company Profile Website</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">Landing Page</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">🏢</span>
@@ -809,7 +924,7 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://jagatarastudio.com/" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--muted);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://jagatarastudio.com/" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--muted);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fas fa-external-link-alt"></i> Live Demo
             </a>
           </div>
@@ -819,7 +934,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-green" style="margin-bottom:0.75rem;display:inline-block;">MERN Stack</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">Shayna LMS</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Shayna LMS</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">Platform Learning</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">📚</span>
@@ -837,7 +952,7 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://github.com/lipprendy123/be-lms" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/lipprendy123/be-lms" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> GitHub
             </a>
           </div>
@@ -848,7 +963,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-green" style="margin-bottom:0.75rem;display:inline-block;">Fullstack</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">Music Studio Booking App</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Music Studio Booking App</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">Real-time Scheduling System</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">🎸</span>
@@ -866,7 +981,7 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://github.com/maghfur26/Ceria-Music.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/maghfur26/Ceria-Music.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> GitHub
             </a>
           </div>
@@ -877,7 +992,7 @@
           <div style="display:flex;justify-content:space-between;align-items:start;margin-bottom:1.25rem;">
             <div>
               <span class="badge badge-green" style="margin-bottom:0.75rem;display:inline-block;">FULLSTACK</span>
-              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Syne',sans-serif;">Sistem Booking</h3>
+              <h3 style="font-size:1.1rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Sistem Booking</h3>
               <p style="font-size:0.8rem;color:var(--muted);margin-top:0.25rem;">Sistem Bookings</p>
             </div>
             <span style="font-size:1.5rem;opacity:0.3;">👥</span>
@@ -895,10 +1010,10 @@
           </div>
 
           <div style="display:flex;gap:0.75rem;">
-            <a href="https://github.com/lipprendy123/rewrite-fe-kkp.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/lipprendy123/rewrite-fe-kkp.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> Repo Frontend
             </a>
-            <a href="https://github.com/lipprendy123/facial-server.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Syne',sans-serif;font-weight:600;text-decoration:none;">
+            <a href="https://github.com/lipprendy123/facial-server.git" target="_blank" style="display:flex;align-items:center;gap:0.4rem;font-size:0.75rem;color:var(--accent);font-family:'Space Grotesk',sans-serif;font-weight:600;text-decoration:none;">
               <i class="fab fa-github"></i> Repo Backend
             </a>
           </div>
@@ -933,7 +1048,7 @@
         <div class="timeline-item">
           <div style="display:flex;justify-content:space-between;align-items:start;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
             <div>
-              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Syne',sans-serif;">QA Engineer — Self-Directed Study & Projects</h3>
+              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">QA Tester (Manual & Automation) — Self-Directed Study & Projects</h3>
               <p style="font-size:0.85rem;color:var(--accent);margin-top:0.2rem;">Independent</p>
             </div>
             <span class="badge badge-green">2025 — Present</span>
@@ -946,7 +1061,7 @@
         <div class="timeline-item">
           <div style="display:flex;justify-content:space-between;align-items:start;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
             <div>
-              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Syne',sans-serif;">Fullstack Web Developer — Freelance</h3>
+              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Fullstack Web Developer — Freelance</h3>
               <p style="font-size:0.85rem;color:var(--accent);margin-top:0.2rem;">Sinhasaridev</p>
             </div>
             <span class="badge badge-blue">september 2025 — januari 2026</span>
@@ -959,7 +1074,7 @@
         <div class="timeline-item">
           <div style="display:flex;justify-content:space-between;align-items:start;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
             <div>
-              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Syne',sans-serif;">Backend Developer — Internship / KKP</h3>
+              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Backend Developer — Internship / KKP</h3>
               <p style="font-size:0.85rem;color:var(--accent);margin-top:0.2rem;">CV Inovazi Mandiri</p>
             </div>
             <span class="badge badge-gold">Juli 2025</span>
@@ -972,7 +1087,7 @@
         <div class="timeline-item">
           <div style="display:flex;justify-content:space-between;align-items:start;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
             <div>
-              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Syne',sans-serif;">Fullstack Developer — University Projects</h3>
+              <h3 style="font-size:1.05rem;font-weight:700;font-family:'Space Grotesk',sans-serif;">Fullstack Developer — University Projects</h3>
               <p style="font-size:0.85rem;color:var(--accent);margin-top:0.2rem;">Undergraduate Studies</p>
             </div>
             <span class="badge badge-blue">2022 — 2026</span>
@@ -1159,7 +1274,7 @@
       <p class="section-label">Get In Touch</p>
       <h2 style="font-size:clamp(2rem,4vw,3rem);font-weight:800;margin-bottom:1rem;">Let's work together.</h2>
       <p style="color:var(--muted);max-width:500px;margin:0 auto;line-height:1.7;font-size:0.95rem;">
-        Open to QA Engineer roles, Fullstack Developer positions, and freelance projects. Let's talk.
+        Open to QA Tester (Manual & Automation) roles, Fullstack Developer positions, and freelance projects. Let's talk.
       </p>
     </div>
 
@@ -1170,7 +1285,7 @@
           <i class="fab fa-github" style="font-size:1.2rem;color:var(--text);"></i>
         </div>
         <div>
-          <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.9rem;">GitHub</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;">GitHub</div>
           <div style="font-size:0.75rem;color:var(--muted);">github.com/alif</div>
         </div>
         <i class="fas fa-arrow-right" style="margin-left:auto;font-size:0.75rem;color:var(--muted);"></i>
@@ -1181,7 +1296,7 @@
           <i class="fab fa-linkedin-in" style="font-size:1.2rem;color:#4FC3F7;"></i>
         </div>
         <div>
-          <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.9rem;">LinkedIn</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;">LinkedIn</div>
           <div style="font-size:0.75rem;color:var(--muted);">linkedin.com/in/alif</div>
         </div>
         <i class="fas fa-arrow-right" style="margin-left:auto;font-size:0.75rem;color:var(--muted);"></i>
@@ -1192,7 +1307,7 @@
           <i class="fas fa-envelope" style="font-size:1.1rem;color:var(--accent);"></i>
         </div>
         <div>
-          <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.9rem;">Email</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;">Email</div>
           <div style="font-size:0.75rem;color:var(--muted);">alifrendy663@gmail.com</div>
         </div>
         <i class="fas fa-arrow-right" style="margin-left:auto;font-size:0.75rem;color:var(--muted);"></i>
@@ -1203,7 +1318,7 @@
           <i class="fab fa-whatsapp" style="font-size:1.2rem;color:#25D366;"></i>
         </div>
         <div>
-          <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.9rem;">WhatsApp</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;">WhatsApp</div>
           <div style="font-size:0.75rem;color:var(--muted);">+62 838-0724-1152</div>
         </div>
         <i class="fas fa-arrow-right" style="margin-left:auto;font-size:0.75rem;color:var(--muted);"></i>
@@ -1214,7 +1329,7 @@
           <i class="fab fa-instagram style="font-size:1.2rem;color:#25D366;"></i>
         </div>
         <div>
-          <div style="font-family:'Syne',sans-serif;font-weight:600;font-size:0.9rem;">Instagram</div>
+          <div style="font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:0.9rem;">Instagram</div>
           <div style="font-size:0.75rem;color:var(--muted);">@rndyalif</div>
         </div>
         <i class="fas fa-arrow-right" style="margin-left:auto;font-size:0.75rem;color:var(--muted);"></i>
@@ -1225,7 +1340,7 @@
     <!-- Big CTA -->
     <div class="fade-up" style="margin-top:4rem;text-align:center;">
       <div style="display:inline-block;padding:0.4rem 1.25rem;background:rgba(125,249,194,0.07);border:1px solid rgba(125,249,194,0.15);border-radius:2px;margin-bottom:1.5rem;">
-        <span style="font-family:'Syne',sans-serif;font-size:0.7rem;letter-spacing:0.15em;color:var(--accent);">READY TO COLLABORATE</span>
+        <span style="font-family:'Space Grotesk',sans-serif;font-size:0.7rem;letter-spacing:0.15em;color:var(--accent);">READY TO COLLABORATE</span>
       </div>
       <br/>
       <a href="mailto:alifrendy663@gmail.com" class="btn-primary" style="font-size:0.85rem;padding:1rem 2.5rem;">
@@ -1240,7 +1355,7 @@
 <footer style="border-top:1px solid var(--glass-border);padding:2rem 0;">
   <div class="max-w-7xl mx-auto px-6 flex items-center justify-between flex-wrap gap-4">
     <div style="display:flex;align-items:center;gap:0.5rem;">
-      <span style="font-family:'Syne',sans-serif;font-weight:800;color:var(--accent);">AR</span>
+      <span style="font-family:'Space Grotesk',sans-serif;font-weight:800;color:var(--accent);">AR</span>
       <span style="font-size:0.65rem;color:var(--muted);letter-spacing:0.1em;">FULLSTACK DEV & QA</span>
     </div>
     <p style="font-size:0.75rem;color:var(--muted);">© 2026 — Stitched together by Me😉.</p>
@@ -1367,7 +1482,7 @@ document.addEventListener('keydown', e => {
       width:36px; height:36px; border-radius:50%;
       background:var(--accent); color:var(--bg); border:none; cursor:pointer;
       font-size:0.85rem; display:flex; align-items:center; justify-content:center;
-      font-family:'Syne',sans-serif; font-weight:800;
+      font-family:'Space Grotesk',sans-serif; font-weight:800;
       box-shadow:0 4px 20px rgba(125,249,194,0.4);
     ">✕</button>
     <!-- Image -->
@@ -1383,7 +1498,7 @@ document.addEventListener('keydown', e => {
         padding:0.55rem 1.25rem;
         background:rgba(125,249,194,0.08); color:var(--accent);
         border:1px solid rgba(125,249,194,0.2); border-radius:3px;
-        font-family:'Syne',sans-serif; font-size:0.75rem; font-weight:600;
+        font-family:'Space Grotesk',sans-serif; font-size:0.75rem; font-weight:600;
         letter-spacing:0.08em; text-decoration:none; text-transform:uppercase;
         transition:all 0.2s ease;
       ">
